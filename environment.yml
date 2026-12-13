@@ -24,6 +24,6 @@ dependencies:
   - tornado
   - pip
   - pip:
-      - epam.indigo==1.4.3
+      - epam.indigo==1.49.0
       - connexion[swagger-ui]
       - flask-cors
